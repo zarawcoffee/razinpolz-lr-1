@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Заказ еды онлайн</title>
+  <meta name="description" content="Сервис заказа еды">
+  <meta name="author" content="Заранков Всеволод, ДКИП-301рвмп">
+  <link rel="icon" href="assets/favicon.ico">
+
+  <meta name="theme-color" content="#ff6b35">
+</head>
+<body>
+  <header id="top">
+    <h1>Доставка Еды</h1>
+    <p>Быстрая доставка еды</p>
+  </header>
+
+  <nav aria-label="Основное меню">
+    <ul>
+      <li><a href="#restaurants">Рестораны</a></li>
+      <li><a href="#cart">Корзина</a></li>
+      <li><a href="#order">Оформить заказ</a></li>
+      <li><a href="#status">Статус заказа</a></li>
+      <li><a href="#top">Наверх</a></li>
+    </ul>
+  </nav>
+
+  <main id="main">
+    <section id="restaurants">
+      <h2>Рестораны</h2>
+      <article>
+        <header><h3>«Пицца Мастер»</h3></header>
+        <figure>
+          <img src="/pizza.jpg" alt="Пицца Маргарита" loading="lazy" width="200">
+          <figcaption>Рис. 1 — Популярное блюдо</figcaption>
+        </figure>
+        <p>Среднее время доставки: <time datetime="PT30M">30 минут</time>. Мин. заказ — <span>299 ₽</span>.</p>
+        <p><strong>Акции:</strong> <mark>—10%</mark> при первом заказе.</p>
+      </article>
+
+      <article>
+        <header><h3>«Суши Бар»</h3></header>
+        <p>Японская кухня. Работает до <time datetime="23:00">23:00</time>.</p>
+      </article>
+    </section>
+    <section id="cart">
+      <h2>Корзина</h2>
+      <p>У вас <strong>3</strong> позиции на сумму <span>1 497 ₽</span>.</p>
+      <ul>
+        <li>Пицца Маргарита 1 —399 ₽</li>
+        <li>Суши-набор «Микс» × 2 — 2×549 ₽</li>
+      </ul>
+      <p><a href="#order">Перейти к оформлению</a></p>
+    </section>
+    <section id="order">
+      <h2>Оформление заказа</h2>
+      <form id="order-form" method="post" action="#">
+        <fieldset>
+          <legend>Адрес доставки</legend>
+          <label for="address">Адрес</label>
+          <input type="text" id="address" name="address" required placeholder="ул. Ленина, д. 15, кв. 42" autocomplete="address-level1">
+          
+          <label for="phone">Телефон</label>
+          <input type="tel" id="phone" name="phone" pattern="^\+?7[0-9]{10}$" required placeholder="+79990001122" autocomplete="tel">
+        </fieldset>
+
+        <fieldset>
+          <legend>Дополнительно</legend>
+          <label><input type="checkbox" name="cutlery" value="yes"> Приложить приборы</label>
+          <label><input type="checkbox" name="receipt" value="yes" required> Согласен на обработку персональных данных</label>
+          
+          <label for="payment">Способ оплаты</label>
+          <select id="payment" name="payment" required>
+            <optgroup label="Онлайн">
+              <option value="card">Картой онлайн</option>
+              <option value="sbp">СБП</option>
+            </optgroup>
+            <optgroup label="При получении">
+              <option value="cash">Наличными</option>
+            </optgroup>
+          </select>
+        </fieldset>
+
+        <button type="submit">Подтвердить заказ</button>
+        <button type="reset">Очистить</button>
+      </form>
+    </section>
+    <section id="status">
+      <h2>Статус заказа #FD-2026-0317</h2>
+      <details open>
+        <summary>Текущий этап</summary>
+        <p><strong>Готовится</strong> — ваш заказ перед на кухню.</p>
+      </details>
+      <details>
+        <summary>История</summary>
+        <ol>
+          <li>Заказ создан — <time datetime="2026-03-17T14:22">14:22</time></li>
+          <li>Оплата подтверждена — <time datetime="2026-03-17T14:23">14:23</time></li>
+          <li>Передан на кухню — <time datetime="2026-03-17T14:25">14:25</time></li>
+        </ol>
+      </details>
+
+      <div>
+        <p>Ожидаемое время доставки: <var>t</var> = <span>14:55</span> (<abbr title="Service Level Agreement">SLA</abbr> ≤ 45 мин)</p>
+      </div>
+    </section>
+  </main>
+
+  <aside>
+    <h3>Быстрые подсказки</h3>
+    <dl>
+      <dt>SLA</dt><dd>Срок выполнения заказа — до 45 минут</dd>
+      <dt>Купон</dt><dd>Введите <kbd>WELCOME10</kbd> при оформлении</dd>
+      <dt>Отмена</dt><dd>Возможна до передачи на кухню</dd>
+    </dl>
+  </aside>
+
+  <footer>
+    <p>&copy; 2026 Доставка Еды. Все права защищены.</p>
+    <address>
+      Контакты: <a href="support@fooddelivery.ru">support@fooddelivery.ru</a> |
+      <a href="+74951234567">+7 (495) 123-45-67</a>
+    </address>
+  </footer>
+</body>
+</html>
